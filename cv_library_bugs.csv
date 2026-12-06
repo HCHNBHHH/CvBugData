@@ -1,0 +1,1009 @@
+repository,issue_number,issue_url,symptom,root_cause,granular_root_cause,fixing_pattern,granular_fixing_pattern,functional_responsibility
+opencv/opencv,27752,https://github.com/opencv/opencv/issues/27752,Warning,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Binding Method Name Collision,W3
+opencv/opencv,27744,https://github.com/opencv/opencv/issues/27744,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W1
+opencv/opencv,27739,https://github.com/opencv/opencv/issues/27739,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,27729,https://github.com/opencv/opencv/issues/27729,Warning,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,27727,https://github.com/opencv/opencv/issues/27727,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,27654,https://github.com/opencv/opencv/issues/27654,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,27648,https://github.com/opencv/opencv/issues/27648,Test Failure,Logic Error,Pipeline Logic,Structural / Maintenance Fix,Code/Documentation Structure Fix,W4
+opencv/opencv,27639,https://github.com/opencv/opencv/issues/27639,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,27637,https://github.com/opencv/opencv/issues/27637,Warning,Others,Others,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,27626,https://github.com/opencv/opencv/issues/27626,Build Failure,Logic Error,State/Mode Error,Modify Configuration,Modify Configuration,S
+opencv/opencv,27602,https://github.com/opencv/opencv/issues/27602,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,27597,https://github.com/opencv/opencv/issues/27597,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W4
+opencv/opencv,27588,https://github.com/opencv/opencv/issues/27588,Test Failure,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,27568,https://github.com/opencv/opencv/issues/27568,Crash,Numerical Issue,Numerical Issue,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,27565,https://github.com/opencv/opencv/issues/27565,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,27563,https://github.com/opencv/opencv/issues/27563,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,27555,https://github.com/opencv/opencv/issues/27555,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,27543,https://github.com/opencv/opencv/issues/27543,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,27530,https://github.com/opencv/opencv/issues/27530,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,27528,https://github.com/opencv/opencv/issues/27528,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,27521,https://github.com/opencv/opencv/issues/27521,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,27513,https://github.com/opencv/opencv/issues/27513,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,27505,https://github.com/opencv/opencv/issues/27505,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,27494,https://github.com/opencv/opencv/issues/27494,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Update Dependencies,W3
+opencv/opencv,27465,https://github.com/opencv/opencv/issues/27465,Test Failure,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,27456,https://github.com/opencv/opencv/issues/27456,Warning,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,27429,https://github.com/opencv/opencv/issues/27429,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,27413,https://github.com/opencv/opencv/issues/27413,Crash,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,27404,https://github.com/opencv/opencv/issues/27404,Test Failure,Numerical Issue,Numerical Issue,Platform / External Adaptation,Platform Migration,W3
+opencv/opencv,27397,https://github.com/opencv/opencv/issues/27397,Test Failure,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+opencv/opencv,27392,https://github.com/opencv/opencv/issues/27392,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,27382,https://github.com/opencv/opencv/issues/27382,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W4
+opencv/opencv,27380,https://github.com/opencv/opencv/issues/27380,Crash,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Update Dependencies,W3
+opencv/opencv,27373,https://github.com/opencv/opencv/issues/27373,Crash,Interface / Declaration Mismatch,API Contract Mismatch,Modify Invocation,Replace API,W2
+opencv/opencv,27361,https://github.com/opencv/opencv/issues/27361,Crash,Numerical Issue,Numerical Issue,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,27352,https://github.com/opencv/opencv/issues/27352,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,27336,https://github.com/opencv/opencv/issues/27336,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,27329,https://github.com/opencv/opencv/issues/27329,Build Failure,Logic Error,Pipeline Logic,Structural / Maintenance Fix,Code/Documentation Structure Fix,W4
+opencv/opencv,27323,https://github.com/opencv/opencv/issues/27323,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,27319,https://github.com/opencv/opencv/issues/27319,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+opencv/opencv,27310,https://github.com/opencv/opencv/issues/27310,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,27304,https://github.com/opencv/opencv/issues/27304,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+opencv/opencv,27289,https://github.com/opencv/opencv/issues/27289,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,27267,https://github.com/opencv/opencv/issues/27267,Build Failure,Interface / Declaration Mismatch,API Contract Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,27259,https://github.com/opencv/opencv/issues/27259,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,27237,https://github.com/opencv/opencv/issues/27237,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,27236,https://github.com/opencv/opencv/issues/27236,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,27233,https://github.com/opencv/opencv/issues/27233,Build Failure,Interface / Declaration Mismatch,API Contract Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,W4
+opencv/opencv,27225,https://github.com/opencv/opencv/issues/27225,Incorrect Output,Logic Error,Spatial/Geo Error,Modify Computation,Correcting Formula,W3
+opencv/opencv,27219,https://github.com/opencv/opencv/issues/27219,Incorrect Output,Logic Error,Spatial/Geo Error,Modify Invocation,Modify Parameter,W3
+opencv/opencv,27187,https://github.com/opencv/opencv/issues/27187,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Invalid Specifier Cleanup,W4
+opencv/opencv,27183,https://github.com/opencv/opencv/issues/27183,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,27171,https://github.com/opencv/opencv/issues/27171,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,S
+opencv/opencv,27168,https://github.com/opencv/opencv/issues/27168,Warning,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,27166,https://github.com/opencv/opencv/issues/27166,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W1
+opencv/opencv,27158,https://github.com/opencv/opencv/issues/27158,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,27131,https://github.com/opencv/opencv/issues/27131,Interface Mismatch,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Invocation,Replace API,W3
+opencv/opencv,27129,https://github.com/opencv/opencv/issues/27129,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,27105,https://github.com/opencv/opencv/issues/27105,Build Failure,Logic Error,Pipeline Logic,Modify Configuration,Modify Configuration,S
+opencv/opencv,27095,https://github.com/opencv/opencv/issues/27095,Warning,Parameter Handling,Incorrect Handling of Parameters,Modify Configuration,Modify Configuration,S
+opencv/opencv,27091,https://github.com/opencv/opencv/issues/27091,Hang,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W1
+opencv/opencv,27073,https://github.com/opencv/opencv/issues/27073,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,27064,https://github.com/opencv/opencv/issues/27064,Build Failure,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,27048,https://github.com/opencv/opencv/issues/27048,Incorrect Output,Interface / Declaration Mismatch,API Contract Mismatch,Modify Invocation,Replace API,W3
+opencv/opencv,27018,https://github.com/opencv/opencv/issues/27018,Build Failure,Parameter Handling,Incorrect Handling of Parameters,Modify Configuration,Modify Configuration,W3
+opencv/opencv,27014,https://github.com/opencv/opencv/issues/27014,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,27003,https://github.com/opencv/opencv/issues/27003,Incorrect Output,Numerical Issue,Numerical Issue,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,26984,https://github.com/opencv/opencv/issues/26984,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,26972,https://github.com/opencv/opencv/issues/26972,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,26970,https://github.com/opencv/opencv/issues/26970,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,26950,https://github.com/opencv/opencv/issues/26950,Crash,Interface / Declaration Mismatch,Binding / Signature Mismatch,Modify Invocation,Replace API,W3
+opencv/opencv,26947,https://github.com/opencv/opencv/issues/26947,Test Failure,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,26936,https://github.com/opencv/opencv/issues/26936,Crash,Logic Error,Indexing/Boundary,Modify Computation,Correcting Formula,S
+opencv/opencv,26924,https://github.com/opencv/opencv/issues/26924,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,26922,https://github.com/opencv/opencv/issues/26922,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,26916,https://github.com/opencv/opencv/issues/26916,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,26913,https://github.com/opencv/opencv/issues/26913,Incorrect Output,Data / Representation Issue,Shape / Layout,Modify Data Representation,Convert Data Type,W1
+opencv/opencv,26893,https://github.com/opencv/opencv/issues/26893,Test Failure,Logic Error,Algorithm Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,W1
+opencv/opencv,26869,https://github.com/opencv/opencv/issues/26869,Incorrect Output,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,W3
+opencv/opencv,26861,https://github.com/opencv/opencv/issues/26861,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,26839,https://github.com/opencv/opencv/issues/26839,Interface Mismatch,Data / Representation Issue,Data Type,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,26833,https://github.com/opencv/opencv/issues/26833,Crash,Logic Error,Pipeline Logic,Modify Data Representation,Data Reshape,W3
+opencv/opencv,26830,https://github.com/opencv/opencv/issues/26830,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,26829,https://github.com/opencv/opencv/issues/26829,Crash,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,S
+opencv/opencv,26825,https://github.com/opencv/opencv/issues/26825,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W1
+opencv/opencv,26818,https://github.com/opencv/opencv/issues/26818,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+opencv/opencv,26811,https://github.com/opencv/opencv/issues/26811,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W1
+opencv/opencv,26808,https://github.com/opencv/opencv/issues/26808,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Invalid Specifier Cleanup,W4
+opencv/opencv,26795,https://github.com/opencv/opencv/issues/26795,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Configuration,Modify Configuration,W1
+opencv/opencv,26794,https://github.com/opencv/opencv/issues/26794,Warning,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Replace API,W4
+opencv/opencv,26785,https://github.com/opencv/opencv/issues/26785,Test Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,26784,https://github.com/opencv/opencv/issues/26784,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,26780,https://github.com/opencv/opencv/issues/26780,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,26770,https://github.com/opencv/opencv/issues/26770,Build Failure,Interface / Declaration Mismatch,API Contract Mismatch,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,26767,https://github.com/opencv/opencv/issues/26767,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W1
+opencv/opencv,26766,https://github.com/opencv/opencv/issues/26766,Test Failure,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W1
+opencv/opencv,26761,https://github.com/opencv/opencv/issues/26761,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,26759,https://github.com/opencv/opencv/issues/26759,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Import Missing Dependency,W3
+opencv/opencv,26758,https://github.com/opencv/opencv/issues/26758,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,S
+opencv/opencv,26756,https://github.com/opencv/opencv/issues/26756,Test Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,26751,https://github.com/opencv/opencv/issues/26751,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,26749,https://github.com/opencv/opencv/issues/26749,Build Failure,Logic Error,Pipeline Logic,Modify Computation,Add/Modify Assignment Expression,S
+opencv/opencv,26747,https://github.com/opencv/opencv/issues/26747,Build Failure,Logic Error,Pipeline Logic,Modify Configuration,Modify Configuration,S
+opencv/opencv,26722,https://github.com/opencv/opencv/issues/26722,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,26712,https://github.com/opencv/opencv/issues/26712,Build Failure,Logic Error,Pipeline Logic,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,26705,https://github.com/opencv/opencv/issues/26705,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,26683,https://github.com/opencv/opencv/issues/26683,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+opencv/opencv,26673,https://github.com/opencv/opencv/issues/26673,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,26667,https://github.com/opencv/opencv/issues/26667,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W3
+opencv/opencv,26661,https://github.com/opencv/opencv/issues/26661,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,26631,https://github.com/opencv/opencv/issues/26631,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,26626,https://github.com/opencv/opencv/issues/26626,Interface Mismatch,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,26616,https://github.com/opencv/opencv/issues/26616,Incorrect Output,Data / Representation Issue,Shape / Layout,Modify Data Representation,Convert Data Type,W1
+opencv/opencv,26599,https://github.com/opencv/opencv/issues/26599,Warning,Lifecycle / State Management,Incorrect Lifecycle Management,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+opencv/opencv,26593,https://github.com/opencv/opencv/issues/26593,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W1
+opencv/opencv,26588,https://github.com/opencv/opencv/issues/26588,Incorrect Output,Numerical Issue,Numerical Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,26582,https://github.com/opencv/opencv/issues/26582,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,26566,https://github.com/opencv/opencv/issues/26566,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,26561,https://github.com/opencv/opencv/issues/26561,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Import Missing Dependency,W4
+opencv/opencv,26555,https://github.com/opencv/opencv/issues/26555,Incorrect Output,Lifecycle / State Management,Incorrect Lifecycle Management,Modify Control Flow,Add relevant functions/methods,W4
+opencv/opencv,26549,https://github.com/opencv/opencv/issues/26549,Interface Mismatch,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,W2
+opencv/opencv,26542,https://github.com/opencv/opencv/issues/26542,Crash,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,26536,https://github.com/opencv/opencv/issues/26536,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,26526,https://github.com/opencv/opencv/issues/26526,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,26518,https://github.com/opencv/opencv/issues/26518,Interface Mismatch,Interface / Declaration Mismatch,API Contract Mismatch,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,26517,https://github.com/opencv/opencv/issues/26517,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,26502,https://github.com/opencv/opencv/issues/26502,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Update Dependencies,W3
+opencv/opencv,26497,https://github.com/opencv/opencv/issues/26497,Test Failure,Data / Representation Issue,Shape / Layout,Modify Computation,Add/Modify Assignment Expression,W2
+opencv/opencv,26492,https://github.com/opencv/opencv/issues/26492,Incorrect Output,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+opencv/opencv,26457,https://github.com/opencv/opencv/issues/26457,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,26389,https://github.com/opencv/opencv/issues/26389,Crash,Data / Representation Issue,Data Type,Modify Computation,Correcting Formula,W3
+opencv/opencv,26371,https://github.com/opencv/opencv/issues/26371,Incorrect Output,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,W1
+opencv/opencv,26362,https://github.com/opencv/opencv/issues/26362,Test Failure,Numerical Issue,Numerical Issue,Modify Configuration,Modify Configuration,S
+opencv/opencv,26359,https://github.com/opencv/opencv/issues/26359,Test Failure,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,26342,https://github.com/opencv/opencv/issues/26342,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+opencv/opencv,26332,https://github.com/opencv/opencv/issues/26332,Warning,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,26328,https://github.com/opencv/opencv/issues/26328,Build Failure,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,26322,https://github.com/opencv/opencv/issues/26322,Test Failure,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+opencv/opencv,26315,https://github.com/opencv/opencv/issues/26315,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,26308,https://github.com/opencv/opencv/issues/26308,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,26297,https://github.com/opencv/opencv/issues/26297,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,26279,https://github.com/opencv/opencv/issues/26279,Warning,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,26276,https://github.com/opencv/opencv/issues/26276,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W4
+opencv/opencv,26275,https://github.com/opencv/opencv/issues/26275,Build Failure,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,26269,https://github.com/opencv/opencv/issues/26269,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,26264,https://github.com/opencv/opencv/issues/26264,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,26258,https://github.com/opencv/opencv/issues/26258,Warning,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+opencv/opencv,26233,https://github.com/opencv/opencv/issues/26233,Build Failure,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,26218,https://github.com/opencv/opencv/issues/26218,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W2
+opencv/opencv,26193,https://github.com/opencv/opencv/issues/26193,Test Failure,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,26180,https://github.com/opencv/opencv/issues/26180,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,26175,https://github.com/opencv/opencv/issues/26175,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,26161,https://github.com/opencv/opencv/issues/26161,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,26158,https://github.com/opencv/opencv/issues/26158,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,26142,https://github.com/opencv/opencv/issues/26142,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Import Missing Dependency,W4
+opencv/opencv,26139,https://github.com/opencv/opencv/issues/26139,Crash,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,26130,https://github.com/opencv/opencv/issues/26130,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Correcting Formula,W3
+opencv/opencv,26107,https://github.com/opencv/opencv/issues/26107,Test Failure,Logic Error,Pipeline Logic,Modify Configuration,Modify Configuration,W3
+opencv/opencv,26086,https://github.com/opencv/opencv/issues/26086,Crash,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,26076,https://github.com/opencv/opencv/issues/26076,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,26072,https://github.com/opencv/opencv/issues/26072,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,26047,https://github.com/opencv/opencv/issues/26047,Build Failure,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,S
+opencv/opencv,26044,https://github.com/opencv/opencv/issues/26044,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W1
+opencv/opencv,26033,https://github.com/opencv/opencv/issues/26033,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,26027,https://github.com/opencv/opencv/issues/26027,Crash,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,26024,https://github.com/opencv/opencv/issues/26024,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,S
+opencv/opencv,26008,https://github.com/opencv/opencv/issues/26008,Crash,Data / Representation Issue,Data Type,Resource / State Management,Optimize Lifecycle Management,W3
+opencv/opencv,26006,https://github.com/opencv/opencv/issues/26006,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,26000,https://github.com/opencv/opencv/issues/26000,Build Failure,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+opencv/opencv,25982,https://github.com/opencv/opencv/issues/25982,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25976,https://github.com/opencv/opencv/issues/25976,Incorrect Output,Logic Error,Algorithm Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,25969,https://github.com/opencv/opencv/issues/25969,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,25947,https://github.com/opencv/opencv/issues/25947,Incorrect Output,Logic Error,Spatial/Geo Error,Modify Computation,Correcting Formula,W3
+opencv/opencv,25946,https://github.com/opencv/opencv/issues/25946,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,25937,https://github.com/opencv/opencv/issues/25937,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,25928,https://github.com/opencv/opencv/issues/25928,Resource Issue,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Binding Method Name Collision,S
+opencv/opencv,25926,https://github.com/opencv/opencv/issues/25926,Build Failure,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Binding Method Name Collision,S
+opencv/opencv,25925,https://github.com/opencv/opencv/issues/25925,Hang,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W4
+opencv/opencv,25924,https://github.com/opencv/opencv/issues/25924,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,25922,https://github.com/opencv/opencv/issues/25922,Build Failure,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Binding Method Name Collision,S
+opencv/opencv,25920,https://github.com/opencv/opencv/issues/25920,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Configuration,Modify Configuration,S
+opencv/opencv,25916,https://github.com/opencv/opencv/issues/25916,Crash,Interface / Declaration Mismatch,API Contract Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25886,https://github.com/opencv/opencv/issues/25886,Crash,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,25873,https://github.com/opencv/opencv/issues/25873,Incorrect Output,Logic Error,Pipeline Logic,Modify Computation,Add/Modify Assignment Expression,W4
+opencv/opencv,25867,https://github.com/opencv/opencv/issues/25867,Resource Issue,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25843,https://github.com/opencv/opencv/issues/25843,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,25833,https://github.com/opencv/opencv/issues/25833,Incorrect Output,Logic Error,State/Mode Error,Modify Invocation,Replace API,W4
+opencv/opencv,25828,https://github.com/opencv/opencv/issues/25828,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25823,https://github.com/opencv/opencv/issues/25823,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,25821,https://github.com/opencv/opencv/issues/25821,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,25812,https://github.com/opencv/opencv/issues/25812,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25806,https://github.com/opencv/opencv/issues/25806,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,25802,https://github.com/opencv/opencv/issues/25802,Build Failure,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,25777,https://github.com/opencv/opencv/issues/25777,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,25772,https://github.com/opencv/opencv/issues/25772,Interface Mismatch,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,25767,https://github.com/opencv/opencv/issues/25767,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Modify Invocation,Modify Parameter,W3
+opencv/opencv,25762,https://github.com/opencv/opencv/issues/25762,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,25760,https://github.com/opencv/opencv/issues/25760,Crash,Logic Error,State/Mode Error,Modify Configuration,Modify Configuration,W3
+opencv/opencv,25758,https://github.com/opencv/opencv/issues/25758,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,25754,https://github.com/opencv/opencv/issues/25754,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W2
+opencv/opencv,25753,https://github.com/opencv/opencv/issues/25753,Incorrect Output,Logic Error,Pipeline Logic,Modify Invocation,Modify Parameter,W3
+opencv/opencv,25741,https://github.com/opencv/opencv/issues/25741,Test Failure,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W2
+opencv/opencv,25737,https://github.com/opencv/opencv/issues/25737,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,25719,https://github.com/opencv/opencv/issues/25719,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+opencv/opencv,25714,https://github.com/opencv/opencv/issues/25714,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,25711,https://github.com/opencv/opencv/issues/25711,Warning,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,25696,https://github.com/opencv/opencv/issues/25696,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,25694,https://github.com/opencv/opencv/issues/25694,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,25678,https://github.com/opencv/opencv/issues/25678,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Import Missing Dependency,W3
+opencv/opencv,25675,https://github.com/opencv/opencv/issues/25675,Build Failure,Interface / Declaration Mismatch,Binding / Signature Mismatch,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,25674,https://github.com/opencv/opencv/issues/25674,Test Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+opencv/opencv,25666,https://github.com/opencv/opencv/issues/25666,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,25663,https://github.com/opencv/opencv/issues/25663,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,25648,https://github.com/opencv/opencv/issues/25648,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,25646,https://github.com/opencv/opencv/issues/25646,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W4
+opencv/opencv,25645,https://github.com/opencv/opencv/issues/25645,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,25628,https://github.com/opencv/opencv/issues/25628,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,25609,https://github.com/opencv/opencv/issues/25609,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,25601,https://github.com/opencv/opencv/issues/25601,Test Failure,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,25560,https://github.com/opencv/opencv/issues/25560,Test Failure,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,25550,https://github.com/opencv/opencv/issues/25550,Test Failure,Logic Error,State/Mode Error,Modify Control Flow,Add relevant functions/methods,W4
+opencv/opencv,25546,https://github.com/opencv/opencv/issues/25546,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,25545,https://github.com/opencv/opencv/issues/25545,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,W4
+opencv/opencv,25540,https://github.com/opencv/opencv/issues/25540,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Modify Invocation,Modify Parameter,W3
+opencv/opencv,25537,https://github.com/opencv/opencv/issues/25537,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,25536,https://github.com/opencv/opencv/issues/25536,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,25529,https://github.com/opencv/opencv/issues/25529,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,25527,https://github.com/opencv/opencv/issues/25527,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,25522,https://github.com/opencv/opencv/issues/25522,Warning,Others,Others,Structural / Maintenance Fix,Code/Documentation Structure Fix,W1
+opencv/opencv,25521,https://github.com/opencv/opencv/issues/25521,Hang,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,S
+opencv/opencv,25512,https://github.com/opencv/opencv/issues/25512,Incorrect Output,Logic Error,State/Mode Error,Modify Computation,Correcting Formula,W3
+opencv/opencv,25501,https://github.com/opencv/opencv/issues/25501,Resource Issue,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,25499,https://github.com/opencv/opencv/issues/25499,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W1
+opencv/opencv,25498,https://github.com/opencv/opencv/issues/25498,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25497,https://github.com/opencv/opencv/issues/25497,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add relevant functions/methods,W4
+opencv/opencv,25482,https://github.com/opencv/opencv/issues/25482,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,W3
+opencv/opencv,25478,https://github.com/opencv/opencv/issues/25478,Incorrect Output,Environment / Dependency Incompatibility,Platform Incompatibility,Others,Others,W4
+opencv/opencv,25472,https://github.com/opencv/opencv/issues/25472,Crash,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25470,https://github.com/opencv/opencv/issues/25470,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,25464,https://github.com/opencv/opencv/issues/25464,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,25456,https://github.com/opencv/opencv/issues/25456,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,25440,https://github.com/opencv/opencv/issues/25440,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Structural / Maintenance Fix,Code/Documentation Structure Fix,W4
+opencv/opencv,25421,https://github.com/opencv/opencv/issues/25421,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,25404,https://github.com/opencv/opencv/issues/25404,Incorrect Output,Data / Representation Issue,Data Type,Modify Computation,Correcting Formula,W3
+opencv/opencv,25403,https://github.com/opencv/opencv/issues/25403,Build Failure,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,25401,https://github.com/opencv/opencv/issues/25401,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,25389,https://github.com/opencv/opencv/issues/25389,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25374,https://github.com/opencv/opencv/issues/25374,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,25370,https://github.com/opencv/opencv/issues/25370,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,25366,https://github.com/opencv/opencv/issues/25366,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Data Representation,Data Reshape,W3
+opencv/opencv,25363,https://github.com/opencv/opencv/issues/25363,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,25359,https://github.com/opencv/opencv/issues/25359,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,25358,https://github.com/opencv/opencv/issues/25358,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,25348,https://github.com/opencv/opencv/issues/25348,Build Failure,Others,Others,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,25318,https://github.com/opencv/opencv/issues/25318,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,25313,https://github.com/opencv/opencv/issues/25313,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,25311,https://github.com/opencv/opencv/issues/25311,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,W3
+opencv/opencv,25310,https://github.com/opencv/opencv/issues/25310,Test Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,25302,https://github.com/opencv/opencv/issues/25302,Test Failure,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25298,https://github.com/opencv/opencv/issues/25298,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W1
+opencv/opencv,25295,https://github.com/opencv/opencv/issues/25295,Warning,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,25286,https://github.com/opencv/opencv/issues/25286,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,25284,https://github.com/opencv/opencv/issues/25284,Incorrect Output,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,25278,https://github.com/opencv/opencv/issues/25278,Crash,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,25274,https://github.com/opencv/opencv/issues/25274,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add relevant functions/methods,W1
+opencv/opencv,25265,https://github.com/opencv/opencv/issues/25265,Crash,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25261,https://github.com/opencv/opencv/issues/25261,Crash,Logic Error,State/Mode Error,Modify Control Flow,Add relevant functions/methods,W4
+opencv/opencv,25259,https://github.com/opencv/opencv/issues/25259,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25256,https://github.com/opencv/opencv/issues/25256,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,25253,https://github.com/opencv/opencv/issues/25253,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,25239,https://github.com/opencv/opencv/issues/25239,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,S
+opencv/opencv,25228,https://github.com/opencv/opencv/issues/25228,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,S
+opencv/opencv,25226,https://github.com/opencv/opencv/issues/25226,Resource Issue,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,25193,https://github.com/opencv/opencv/issues/25193,Incorrect Output,Data / Representation Issue,Data Type,Modify Computation,Correcting Formula,W3
+opencv/opencv,25191,https://github.com/opencv/opencv/issues/25191,Test Failure,Logic Error,State/Mode Error,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,25187,https://github.com/opencv/opencv/issues/25187,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,25185,https://github.com/opencv/opencv/issues/25185,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,25174,https://github.com/opencv/opencv/issues/25174,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+opencv/opencv,25173,https://github.com/opencv/opencv/issues/25173,Crash,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,25138,https://github.com/opencv/opencv/issues/25138,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25133,https://github.com/opencv/opencv/issues/25133,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,25127,https://github.com/opencv/opencv/issues/25127,Build Failure,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,W2
+opencv/opencv,25108,https://github.com/opencv/opencv/issues/25108,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,W1
+opencv/opencv,25103,https://github.com/opencv/opencv/issues/25103,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,25102,https://github.com/opencv/opencv/issues/25102,Test Failure,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,25081,https://github.com/opencv/opencv/issues/25081,Incorrect Output,Logic Error,State/Mode Error,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,25078,https://github.com/opencv/opencv/issues/25078,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,S
+opencv/opencv,25077,https://github.com/opencv/opencv/issues/25077,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25070,https://github.com/opencv/opencv/issues/25070,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25066,https://github.com/opencv/opencv/issues/25066,Build Failure,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+opencv/opencv,25053,https://github.com/opencv/opencv/issues/25053,Hang,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,W3
+opencv/opencv,25051,https://github.com/opencv/opencv/issues/25051,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,25031,https://github.com/opencv/opencv/issues/25031,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,25003,https://github.com/opencv/opencv/issues/25003,Test Failure,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24991,https://github.com/opencv/opencv/issues/24991,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,24990,https://github.com/opencv/opencv/issues/24990,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,24983,https://github.com/opencv/opencv/issues/24983,Build Failure,Interface / Declaration Mismatch,API Contract Mismatch,Modify Invocation,Replace API,W3
+opencv/opencv,24979,https://github.com/opencv/opencv/issues/24979,Incorrect Output,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,24975,https://github.com/opencv/opencv/issues/24975,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,24967,https://github.com/opencv/opencv/issues/24967,Hang,Numerical Issue,Numerical Issue,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24966,https://github.com/opencv/opencv/issues/24966,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,24964,https://github.com/opencv/opencv/issues/24964,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,24963,https://github.com/opencv/opencv/issues/24963,Crash,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,24960,https://github.com/opencv/opencv/issues/24960,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,24955,https://github.com/opencv/opencv/issues/24955,Incorrect Output,Logic Error,State/Mode Error,Modify Invocation,Modify Parameter,W2
+opencv/opencv,24954,https://github.com/opencv/opencv/issues/24954,Test Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,24926,https://github.com/opencv/opencv/issues/24926,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,24923,https://github.com/opencv/opencv/issues/24923,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,24917,https://github.com/opencv/opencv/issues/24917,Test Failure,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,24911,https://github.com/opencv/opencv/issues/24911,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24905,https://github.com/opencv/opencv/issues/24905,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,24894,https://github.com/opencv/opencv/issues/24894,Test Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,S
+opencv/opencv,24890,https://github.com/opencv/opencv/issues/24890,Build Failure,Interface / Declaration Mismatch,API Contract Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,24883,https://github.com/opencv/opencv/issues/24883,Test Failure,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24871,https://github.com/opencv/opencv/issues/24871,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,24861,https://github.com/opencv/opencv/issues/24861,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24851,https://github.com/opencv/opencv/issues/24851,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,24850,https://github.com/opencv/opencv/issues/24850,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,24838,https://github.com/opencv/opencv/issues/24838,Crash,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24835,https://github.com/opencv/opencv/issues/24835,Incorrect Output,Logic Error,State/Mode Error,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,24806,https://github.com/opencv/opencv/issues/24806,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24803,https://github.com/opencv/opencv/issues/24803,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,24797,https://github.com/opencv/opencv/issues/24797,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24792,https://github.com/opencv/opencv/issues/24792,Warning,Logic Error,Pipeline Logic,Structural / Maintenance Fix,Invalid Specifier Cleanup,W4
+opencv/opencv,24789,https://github.com/opencv/opencv/issues/24789,Build Failure,Parameter Handling,Incorrect Handling of Parameters,Modify Configuration,Modify Configuration,S
+opencv/opencv,24774,https://github.com/opencv/opencv/issues/24774,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,24772,https://github.com/opencv/opencv/issues/24772,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Invocation,Replace API,W4
+opencv/opencv,24757,https://github.com/opencv/opencv/issues/24757,Test Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,24746,https://github.com/opencv/opencv/issues/24746,Test Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,24734,https://github.com/opencv/opencv/issues/24734,Build Failure,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24731,https://github.com/opencv/opencv/issues/24731,Test Failure,Others,Others,Others,Others,W3
+opencv/opencv,24729,https://github.com/opencv/opencv/issues/24729,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,24721,https://github.com/opencv/opencv/issues/24721,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24714,https://github.com/opencv/opencv/issues/24714,Crash,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24705,https://github.com/opencv/opencv/issues/24705,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Platform / External Adaptation,Update URL,S
+opencv/opencv,24703,https://github.com/opencv/opencv/issues/24703,Crash,Data / Representation Issue,Data Type,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24697,https://github.com/opencv/opencv/issues/24697,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,24688,https://github.com/opencv/opencv/issues/24688,Build Failure,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,24687,https://github.com/opencv/opencv/issues/24687,Incorrect Output,Data / Representation Issue,Shape / Layout,Modify Data Representation,Convert Data Type,W1
+opencv/opencv,24684,https://github.com/opencv/opencv/issues/24684,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24679,https://github.com/opencv/opencv/issues/24679,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,24677,https://github.com/opencv/opencv/issues/24677,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Invocation,Replace API,W3
+opencv/opencv,24671,https://github.com/opencv/opencv/issues/24671,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24663,https://github.com/opencv/opencv/issues/24663,Build Failure,Logic Error,State/Mode Error,Modify Configuration,Modify Configuration,S
+opencv/opencv,24635,https://github.com/opencv/opencv/issues/24635,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,24633,https://github.com/opencv/opencv/issues/24633,Incorrect Output,Logic Error,Spatial/Geo Error,Others,Others,W3
+opencv/opencv,24632,https://github.com/opencv/opencv/issues/24632,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W1
+opencv/opencv,24631,https://github.com/opencv/opencv/issues/24631,Crash,Numerical Issue,Numerical Issue,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24614,https://github.com/opencv/opencv/issues/24614,Incorrect Output,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Modify Configuration,W3
+opencv/opencv,24612,https://github.com/opencv/opencv/issues/24612,Crash,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,24606,https://github.com/opencv/opencv/issues/24606,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,24590,https://github.com/opencv/opencv/issues/24590,Incorrect Output,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,W4
+opencv/opencv,24588,https://github.com/opencv/opencv/issues/24588,Build Failure,Parameter Handling,Incorrect Handling of Parameters,Modify Configuration,Modify Configuration,S
+opencv/opencv,24585,https://github.com/opencv/opencv/issues/24585,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,S
+opencv/opencv,24583,https://github.com/opencv/opencv/issues/24583,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,24573,https://github.com/opencv/opencv/issues/24573,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,24568,https://github.com/opencv/opencv/issues/24568,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24567,https://github.com/opencv/opencv/issues/24567,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,24563,https://github.com/opencv/opencv/issues/24563,Incorrect Output,Data / Representation Issue,Shape / Layout,Modify Computation,Add/Modify Assignment Expression,W1
+opencv/opencv,20872,https://github.com/opencv/opencv/issues/20872,Build Failure,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,S
+opencv/opencv,24540,https://github.com/opencv/opencv/issues/24540,Incorrect Output,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,W3
+opencv/opencv,24534,https://github.com/opencv/opencv/issues/24534,Crash,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,24530,https://github.com/opencv/opencv/issues/24530,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Modify Configuration,S
+opencv/opencv,24523,https://github.com/opencv/opencv/issues/24523,Crash,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,24520,https://github.com/opencv/opencv/issues/24520,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,24498,https://github.com/opencv/opencv/issues/24498,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,24482,https://github.com/opencv/opencv/issues/24482,Incorrect Output,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,W3
+opencv/opencv,24472,https://github.com/opencv/opencv/issues/24472,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24460,https://github.com/opencv/opencv/issues/24460,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,24450,https://github.com/opencv/opencv/issues/24450,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24448,https://github.com/opencv/opencv/issues/24448,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,24443,https://github.com/opencv/opencv/issues/24443,Crash,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,W2
+opencv/opencv,24437,https://github.com/opencv/opencv/issues/24437,Test Failure,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24435,https://github.com/opencv/opencv/issues/24435,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,W3
+opencv/opencv,24431,https://github.com/opencv/opencv/issues/24431,Warning,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24487,https://github.com/opencv/opencv/issues/24487,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W1
+opencv/opencv,24418,https://github.com/opencv/opencv/issues/24418,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,24410,https://github.com/opencv/opencv/issues/24410,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,24408,https://github.com/opencv/opencv/issues/24408,Test Failure,Logic Error,Algorithm Mismatch,Modify Invocation,Modify Parameter,W3
+opencv/opencv,24406,https://github.com/opencv/opencv/issues/24406,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,24392,https://github.com/opencv/opencv/issues/24392,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Modify Configuration,W3
+opencv/opencv,24391,https://github.com/opencv/opencv/issues/24391,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,24385,https://github.com/opencv/opencv/issues/24385,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,24377,https://github.com/opencv/opencv/issues/24377,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,24366,https://github.com/opencv/opencv/issues/24366,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,24358,https://github.com/opencv/opencv/issues/24358,Test Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,24352,https://github.com/opencv/opencv/issues/24352,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Binding Method Name Collision,S
+opencv/opencv,24348,https://github.com/opencv/opencv/issues/24348,Test Failure,Numerical Issue,Numerical Issue,Modify Data Representation,Data Reshape,W3
+opencv/opencv,24336,https://github.com/opencv/opencv/issues/24336,Test Failure,Concurrency Issue,Concurrency Issue,Modify Configuration,Modify Configuration,S
+opencv/opencv,24330,https://github.com/opencv/opencv/issues/24330,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24319,https://github.com/opencv/opencv/issues/24319,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,24312,https://github.com/opencv/opencv/issues/24312,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+opencv/opencv,24311,https://github.com/opencv/opencv/issues/24311,Test Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,24308,https://github.com/opencv/opencv/issues/24308,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,24304,https://github.com/opencv/opencv/issues/24304,Build Failure,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+opencv/opencv,24300,https://github.com/opencv/opencv/issues/24300,Incorrect Output,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,24297,https://github.com/opencv/opencv/issues/24297,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24281,https://github.com/opencv/opencv/issues/24281,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24268,https://github.com/opencv/opencv/issues/24268,Build Failure,Interface / Declaration Mismatch,API Contract Mismatch,Modify Configuration,Modify Configuration,W3
+opencv/opencv,24256,https://github.com/opencv/opencv/issues/24256,Test Failure,Numerical Issue,Numerical Issue,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,24249,https://github.com/opencv/opencv/issues/24249,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,24242,https://github.com/opencv/opencv/issues/24242,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+opencv/opencv,24222,https://github.com/opencv/opencv/issues/24222,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24220,https://github.com/opencv/opencv/issues/24220,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24217,https://github.com/opencv/opencv/issues/24217,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24213,https://github.com/opencv/opencv/issues/24213,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,S
+opencv/opencv,24207,https://github.com/opencv/opencv/issues/24207,Incorrect Output,Logic Error,State/Mode Error,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,24206,https://github.com/opencv/opencv/issues/24206,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W3
+opencv/opencv,24198,https://github.com/opencv/opencv/issues/24198,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,24187,https://github.com/opencv/opencv/issues/24187,Resource Issue,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,24185,https://github.com/opencv/opencv/issues/24185,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W4
+opencv/opencv,24182,https://github.com/opencv/opencv/issues/24182,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,24181,https://github.com/opencv/opencv/issues/24181,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Import Missing Dependency,W3
+opencv/opencv,24177,https://github.com/opencv/opencv/issues/24177,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,24171,https://github.com/opencv/opencv/issues/24171,Incorrect Output,Logic Error,Pipeline Logic,Modify Computation,Add/Modify Assignment Expression,W4
+opencv/opencv,24163,https://github.com/opencv/opencv/issues/24163,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,24149,https://github.com/opencv/opencv/issues/24149,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,S
+opencv/opencv,24148,https://github.com/opencv/opencv/issues/24148,Crash,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,24146,https://github.com/opencv/opencv/issues/24146,Resource Issue,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24145,https://github.com/opencv/opencv/issues/24145,Resource Issue,Logic Error,Algorithm Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,24144,https://github.com/opencv/opencv/issues/24144,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,W3
+opencv/opencv,24141,https://github.com/opencv/opencv/issues/24141,Build Failure,Parameter Handling,Incorrect Handling of Parameters,Modify Configuration,Modify Configuration,S
+opencv/opencv,24127,https://github.com/opencv/opencv/issues/24127,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,24114,https://github.com/opencv/opencv/issues/24114,Crash,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Invocation,Modify Parameter,W3
+opencv/opencv,24113,https://github.com/opencv/opencv/issues/24113,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,24112,https://github.com/opencv/opencv/issues/24112,Incorrect Output,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,24111,https://github.com/opencv/opencv/issues/24111,Test Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,24109,https://github.com/opencv/opencv/issues/24109,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,24102,https://github.com/opencv/opencv/issues/24102,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24100,https://github.com/opencv/opencv/issues/24100,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24097,https://github.com/opencv/opencv/issues/24097,Incorrect Output,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,W4
+opencv/opencv,24094,https://github.com/opencv/opencv/issues/24094,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,24085,https://github.com/opencv/opencv/issues/24085,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,24082,https://github.com/opencv/opencv/issues/24082,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,24081,https://github.com/opencv/opencv/issues/24081,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,24077,https://github.com/opencv/opencv/issues/24077,Incorrect Output,Logic Error,State/Mode Error,Modify Invocation,Modify Parameter,W3
+opencv/opencv,24076,https://github.com/opencv/opencv/issues/24076,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24067,https://github.com/opencv/opencv/issues/24067,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24064,https://github.com/opencv/opencv/issues/24064,Resource Issue,Logic Error,Pipeline Logic,Modify Configuration,Modify Configuration,W3
+opencv/opencv,24057,https://github.com/opencv/opencv/issues/24057,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,S
+opencv/opencv,24053,https://github.com/opencv/opencv/issues/24053,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,24051,https://github.com/opencv/opencv/issues/24051,Test Failure,Data / Representation Issue,Shape / Layout,Modify Configuration,Modify Configuration,W3
+opencv/opencv,24044,https://github.com/opencv/opencv/issues/24044,Incorrect Output,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,W3
+opencv/opencv,24041,https://github.com/opencv/opencv/issues/24041,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24038,https://github.com/opencv/opencv/issues/24038,Interface Mismatch,Interface / Declaration Mismatch,Binding / Signature Mismatch,Modify Invocation,Modify Parameter,W2
+opencv/opencv,24030,https://github.com/opencv/opencv/issues/24030,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,24017,https://github.com/opencv/opencv/issues/24017,Test Failure,Numerical Issue,Numerical Issue,Modify Configuration,Modify Configuration,W3
+opencv/opencv,24016,https://github.com/opencv/opencv/issues/24016,Test Failure,Numerical Issue,Numerical Issue,Modify Configuration,Modify Configuration,W3
+opencv/opencv,24014,https://github.com/opencv/opencv/issues/24014,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,24011,https://github.com/opencv/opencv/issues/24011,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,24002,https://github.com/opencv/opencv/issues/24002,Test Failure,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,23994,https://github.com/opencv/opencv/issues/23994,Interface Mismatch,Interface / Declaration Mismatch,API Contract Mismatch,Modify Control Flow,Add relevant functions/methods,S
+opencv/opencv,23992,https://github.com/opencv/opencv/issues/23992,Incorrect Output,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,23984,https://github.com/opencv/opencv/issues/23984,Build Failure,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,23982,https://github.com/opencv/opencv/issues/23982,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,W3
+opencv/opencv,23977,https://github.com/opencv/opencv/issues/23977,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W3
+opencv/opencv,23962,https://github.com/opencv/opencv/issues/23962,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,23950,https://github.com/opencv/opencv/issues/23950,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,23947,https://github.com/opencv/opencv/issues/23947,Test Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,23946,https://github.com/opencv/opencv/issues/23946,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,23945,https://github.com/opencv/opencv/issues/23945,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,23941,https://github.com/opencv/opencv/issues/23941,Resource Issue,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,23937,https://github.com/opencv/opencv/issues/23937,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,23935,https://github.com/opencv/opencv/issues/23935,Test Failure,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,23932,https://github.com/opencv/opencv/issues/23932,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,23925,https://github.com/opencv/opencv/issues/23925,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,23910,https://github.com/opencv/opencv/issues/23910,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W2
+opencv/opencv,23905,https://github.com/opencv/opencv/issues/23905,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23902,https://github.com/opencv/opencv/issues/23902,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Modify Configuration,W3
+opencv/opencv,23895,https://github.com/opencv/opencv/issues/23895,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23893,https://github.com/opencv/opencv/issues/23893,Build Failure,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,23912,https://github.com/opencv/opencv/issues/23912,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+opencv/opencv,23886,https://github.com/opencv/opencv/issues/23886,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23870,https://github.com/opencv/opencv/issues/23870,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,23850,https://github.com/opencv/opencv/issues/23850,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,23849,https://github.com/opencv/opencv/issues/23849,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,23823,https://github.com/opencv/opencv/issues/23823,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,23822,https://github.com/opencv/opencv/issues/23822,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,23808,https://github.com/opencv/opencv/issues/23808,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W1
+opencv/opencv,23782,https://github.com/opencv/opencv/issues/23782,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,23781,https://github.com/opencv/opencv/issues/23781,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,23780,https://github.com/opencv/opencv/issues/23780,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W2
+opencv/opencv,23779,https://github.com/opencv/opencv/issues/23779,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,23777,https://github.com/opencv/opencv/issues/23777,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,23776,https://github.com/opencv/opencv/issues/23776,Interface Mismatch,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,23770,https://github.com/opencv/opencv/issues/23770,Incorrect Output,Numerical Issue,Numerical Issue,Others,Others,S
+opencv/opencv,23764,https://github.com/opencv/opencv/issues/23764,Incorrect Output,Interface / Declaration Mismatch,Binding / Signature Mismatch,Modify Data Representation,Convert Data Type,S
+opencv/opencv,23760,https://github.com/opencv/opencv/issues/23760,Crash,Logic Error,State/Mode Error,Modify Invocation,Replace API,W3
+opencv/opencv,23753,https://github.com/opencv/opencv/issues/23753,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,23747,https://github.com/opencv/opencv/issues/23747,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23744,https://github.com/opencv/opencv/issues/23744,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23739,https://github.com/opencv/opencv/issues/23739,Build Failure,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,23737,https://github.com/opencv/opencv/issues/23737,Test Failure,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,23733,https://github.com/opencv/opencv/issues/23733,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,21532,https://github.com/opencv/opencv/issues/21532,Crash,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,23730,https://github.com/opencv/opencv/issues/23730,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,23728,https://github.com/opencv/opencv/issues/23728,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,23723,https://github.com/opencv/opencv/issues/23723,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Binding Method Name Collision,W3
+opencv/opencv,23710,https://github.com/opencv/opencv/issues/23710,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+opencv/opencv,23700,https://github.com/opencv/opencv/issues/23700,Interface Mismatch,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,23687,https://github.com/opencv/opencv/issues/23687,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,S
+opencv/opencv,23685,https://github.com/opencv/opencv/issues/23685,Incorrect Output,Lifecycle / State Management,Incorrect Lifecycle Management,Modify Data Representation,Data Reshape,W3
+opencv/opencv,23659,https://github.com/opencv/opencv/issues/23659,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,W3
+opencv/opencv,23650,https://github.com/opencv/opencv/issues/23650,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Invocation,Replace API,W3
+opencv/opencv,23633,https://github.com/opencv/opencv/issues/23633,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,S
+opencv/opencv,23621,https://github.com/opencv/opencv/issues/23621,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Platform / External Adaptation,Update URL,S
+opencv/opencv,23617,https://github.com/opencv/opencv/issues/23617,Warning,Others,Others,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,23610,https://github.com/opencv/opencv/issues/23610,Incorrect Output,Logic Error,Pipeline Logic,Platform / External Adaptation,Update URL,S
+opencv/opencv,23602,https://github.com/opencv/opencv/issues/23602,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,S
+opencv/opencv,23590,https://github.com/opencv/opencv/issues/23590,Resource Issue,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,S
+opencv/opencv,23585,https://github.com/opencv/opencv/issues/23585,Incorrect Output,Interface / Declaration Mismatch,API Contract Mismatch,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,23570,https://github.com/opencv/opencv/issues/23570,Incorrect Output,Data / Representation Issue,Shape / Layout,Platform / External Adaptation,Platform Migration,W4
+opencv/opencv,23569,https://github.com/opencv/opencv/issues/23569,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Modify Configuration,S
+opencv/opencv,23562,https://github.com/opencv/opencv/issues/23562,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,23556,https://github.com/opencv/opencv/issues/23556,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23546,https://github.com/opencv/opencv/issues/23546,Incorrect Output,Numerical Issue,Numerical Issue,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,23520,https://github.com/opencv/opencv/issues/23520,Incorrect Output,Data / Representation Issue,Shape / Layout,Modify Computation,Correcting Formula,W3
+opencv/opencv,23519,https://github.com/opencv/opencv/issues/23519,Crash,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,23517,https://github.com/opencv/opencv/issues/23517,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23512,https://github.com/opencv/opencv/issues/23512,Crash,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,23508,https://github.com/opencv/opencv/issues/23508,Test Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,23493,https://github.com/opencv/opencv/issues/23493,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,23488,https://github.com/opencv/opencv/issues/23488,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,23465,https://github.com/opencv/opencv/issues/23465,Test Failure,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23463,https://github.com/opencv/opencv/issues/23463,Crash,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Update Dependencies,W3
+opencv/opencv,23459,https://github.com/opencv/opencv/issues/23459,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+opencv/opencv,23455,https://github.com/opencv/opencv/issues/23455,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,23445,https://github.com/opencv/opencv/issues/23445,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W1
+opencv/opencv,23440,https://github.com/opencv/opencv/issues/23440,Crash,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Binding Method Name Collision,W3
+opencv/opencv,23438,https://github.com/opencv/opencv/issues/23438,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23437,https://github.com/opencv/opencv/issues/23437,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,23435,https://github.com/opencv/opencv/issues/23435,Crash,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23422,https://github.com/opencv/opencv/issues/23422,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W3
+opencv/opencv,23416,https://github.com/opencv/opencv/issues/23416,Incorrect Output,Data / Representation Issue,Data Type,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,23413,https://github.com/opencv/opencv/issues/23413,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,23398,https://github.com/opencv/opencv/issues/23398,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,23389,https://github.com/opencv/opencv/issues/23389,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23376,https://github.com/opencv/opencv/issues/23376,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,23374,https://github.com/opencv/opencv/issues/23374,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,23365,https://github.com/opencv/opencv/issues/23365,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23364,https://github.com/opencv/opencv/issues/23364,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23351,https://github.com/opencv/opencv/issues/23351,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23345,https://github.com/opencv/opencv/issues/23345,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W2
+opencv/opencv,23337,https://github.com/opencv/opencv/issues/23337,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,23336,https://github.com/opencv/opencv/issues/23336,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W4
+opencv/opencv,23329,https://github.com/opencv/opencv/issues/23329,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Import Missing Dependency,W4
+opencv/opencv,23322,https://github.com/opencv/opencv/issues/23322,Incorrect Output,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W1
+opencv/opencv,23315,https://github.com/opencv/opencv/issues/23315,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,23313,https://github.com/opencv/opencv/issues/23313,Build Failure,Parameter Handling,Incorrect Handling of Parameters,Modify Configuration,Modify Configuration,W3
+opencv/opencv,23304,https://github.com/opencv/opencv/issues/23304,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,23302,https://github.com/opencv/opencv/issues/23302,Crash,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,S
+opencv/opencv,23295,https://github.com/opencv/opencv/issues/23295,Interface Mismatch,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23293,https://github.com/opencv/opencv/issues/23293,Build Failure,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,23269,https://github.com/opencv/opencv/issues/23269,Crash,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,23265,https://github.com/opencv/opencv/issues/23265,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,S
+opencv/opencv,23263,https://github.com/opencv/opencv/issues/23263,Interface Mismatch,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,23249,https://github.com/opencv/opencv/issues/23249,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23234,https://github.com/opencv/opencv/issues/23234,Resource Issue,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,23230,https://github.com/opencv/opencv/issues/23230,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,23187,https://github.com/opencv/opencv/issues/23187,Build Failure,Logic Error,Pipeline Logic,Modify Configuration,Modify Configuration,S
+opencv/opencv,23183,https://github.com/opencv/opencv/issues/23183,Crash,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23177,https://github.com/opencv/opencv/issues/23177,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,23176,https://github.com/opencv/opencv/issues/23176,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23171,https://github.com/opencv/opencv/issues/23171,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,23156,https://github.com/opencv/opencv/issues/23156,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,23155,https://github.com/opencv/opencv/issues/23155,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,23152,https://github.com/opencv/opencv/issues/23152,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23151,https://github.com/opencv/opencv/issues/23151,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23142,https://github.com/opencv/opencv/issues/23142,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23137,https://github.com/opencv/opencv/issues/23137,Crash,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Invocation,Modify Parameter,W3
+opencv/opencv,23119,https://github.com/opencv/opencv/issues/23119,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,W1
+opencv/opencv,23105,https://github.com/opencv/opencv/issues/23105,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,23102,https://github.com/opencv/opencv/issues/23102,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,S
+opencv/opencv,23092,https://github.com/opencv/opencv/issues/23092,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,23088,https://github.com/opencv/opencv/issues/23088,Incorrect Output,Logic Error,State/Mode Error,Modify Computation,Add/Modify Assignment Expression,W1
+opencv/opencv,23085,https://github.com/opencv/opencv/issues/23085,Crash,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,23080,https://github.com/opencv/opencv/issues/23080,Crash,Logic Error,Indexing/Boundary,Modify Configuration,Modify Configuration,W3
+opencv/opencv,23074,https://github.com/opencv/opencv/issues/23074,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23072,https://github.com/opencv/opencv/issues/23072,Crash,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23071,https://github.com/opencv/opencv/issues/23071,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W3
+opencv/opencv,23070,https://github.com/opencv/opencv/issues/23070,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,W1
+opencv/opencv,23059,https://github.com/opencv/opencv/issues/23059,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,S
+opencv/opencv,23057,https://github.com/opencv/opencv/issues/23057,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,23056,https://github.com/opencv/opencv/issues/23056,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,23048,https://github.com/opencv/opencv/issues/23048,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Invalid Specifier Cleanup,W3
+opencv/opencv,23046,https://github.com/opencv/opencv/issues/23046,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23044,https://github.com/opencv/opencv/issues/23044,Crash,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,23038,https://github.com/opencv/opencv/issues/23038,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,W3
+opencv/opencv,23034,https://github.com/opencv/opencv/issues/23034,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,23026,https://github.com/opencv/opencv/issues/23026,Crash,Numerical Issue,Numerical Issue,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,23016,https://github.com/opencv/opencv/issues/23016,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,23010,https://github.com/opencv/opencv/issues/23010,Build Failure,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,22991,https://github.com/opencv/opencv/issues/22991,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,W4
+opencv/opencv,22990,https://github.com/opencv/opencv/issues/22990,Crash,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,22989,https://github.com/opencv/opencv/issues/22989,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,22978,https://github.com/opencv/opencv/issues/22978,Test Failure,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22977,https://github.com/opencv/opencv/issues/22977,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,22927,https://github.com/opencv/opencv/issues/22927,Incorrect Output,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+opencv/opencv,22921,https://github.com/opencv/opencv/issues/22921,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,22901,https://github.com/opencv/opencv/issues/22901,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,22893,https://github.com/opencv/opencv/issues/22893,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22892,https://github.com/opencv/opencv/issues/22892,Crash,Numerical Issue,Numerical Issue,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22890,https://github.com/opencv/opencv/issues/22890,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,22876,https://github.com/opencv/opencv/issues/22876,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,22870,https://github.com/opencv/opencv/issues/22870,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,22860,https://github.com/opencv/opencv/issues/22860,Hang,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22859,https://github.com/opencv/opencv/issues/22859,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22852,https://github.com/opencv/opencv/issues/22852,Resource Issue,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,S
+opencv/opencv,22837,https://github.com/opencv/opencv/issues/22837,Incorrect Output,Logic Error,Spatial/Geo Error,Modify Computation,Add/Modify Assignment Expression,W4
+opencv/opencv,22825,https://github.com/opencv/opencv/issues/22825,Resource Issue,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,22799,https://github.com/opencv/opencv/issues/22799,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,22788,https://github.com/opencv/opencv/issues/22788,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Control Flow,Add relevant functions/methods,W3
+opencv/opencv,22770,https://github.com/opencv/opencv/issues/22770,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+opencv/opencv,22769,https://github.com/opencv/opencv/issues/22769,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W4
+opencv/opencv,22767,https://github.com/opencv/opencv/issues/22767,Incorrect Output,Logic Error,Spatial/Geo Error,Modify Computation,Correcting Formula,W4
+opencv/opencv,22766,https://github.com/opencv/opencv/issues/22766,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,22765,https://github.com/opencv/opencv/issues/22765,Crash,Interface / Declaration Mismatch,Binding / Signature Mismatch,Modify Invocation,Modify Parameter,W4
+opencv/opencv,22764,https://github.com/opencv/opencv/issues/22764,Warning,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,22756,https://github.com/opencv/opencv/issues/22756,Crash,Interface / Declaration Mismatch,Binding / Signature Mismatch,Modify Configuration,Modify Configuration,W4
+opencv/opencv,22752,https://github.com/opencv/opencv/issues/22752,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,22740,https://github.com/opencv/opencv/issues/22740,Crash,Interface / Declaration Mismatch,Binding / Signature Mismatch,Modify Invocation,Modify Parameter,W4
+opencv/opencv,22732,https://github.com/opencv/opencv/issues/22732,Incorrect Output,Logic Error,Indexing/Boundary,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,22729,https://github.com/opencv/opencv/issues/22729,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,22728,https://github.com/opencv/opencv/issues/22728,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,22724,https://github.com/opencv/opencv/issues/22724,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,22723,https://github.com/opencv/opencv/issues/22723,Incorrect Output,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Invocation,Replace API,W1
+opencv/opencv,22720,https://github.com/opencv/opencv/issues/22720,Test Failure,Logic Error,Pipeline Logic,Modify Configuration,Modify Configuration,S
+opencv/opencv,22716,https://github.com/opencv/opencv/issues/22716,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,22713,https://github.com/opencv/opencv/issues/22713,Crash,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,22709,https://github.com/opencv/opencv/issues/22709,Hang,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22696,https://github.com/opencv/opencv/issues/22696,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+opencv/opencv,22673,https://github.com/opencv/opencv/issues/22673,Crash,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,W4
+opencv/opencv,22650,https://github.com/opencv/opencv/issues/22650,Incorrect Output,Data / Representation Issue,Shape / Layout,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,22640,https://github.com/opencv/opencv/issues/22640,Resource Issue,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,22625,https://github.com/opencv/opencv/issues/22625,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22623,https://github.com/opencv/opencv/issues/22623,Test Failure,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22622,https://github.com/opencv/opencv/issues/22622,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W1
+opencv/opencv,22609,https://github.com/opencv/opencv/issues/22609,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,22607,https://github.com/opencv/opencv/issues/22607,Build Failure,Interface / Declaration Mismatch,API Contract Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,22597,https://github.com/opencv/opencv/issues/22597,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22595,https://github.com/opencv/opencv/issues/22595,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W4
+opencv/opencv,22561,https://github.com/opencv/opencv/issues/22561,Crash,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Binding Method Name Collision,W4
+opencv/opencv,22551,https://github.com/opencv/opencv/issues/22551,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W1
+opencv/opencv,22537,https://github.com/opencv/opencv/issues/22537,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,22493,https://github.com/opencv/opencv/issues/22493,Hang,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,22492,https://github.com/opencv/opencv/issues/22492,Resource Issue,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,22483,https://github.com/opencv/opencv/issues/22483,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add relevant functions/methods,W4
+opencv/opencv,22450,https://github.com/opencv/opencv/issues/22450,Test Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,W3
+opencv/opencv,22442,https://github.com/opencv/opencv/issues/22442,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22426,https://github.com/opencv/opencv/issues/22426,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+opencv/opencv,22421,https://github.com/opencv/opencv/issues/22421,Incorrect Output,Logic Error,State/Mode Error,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,22388,https://github.com/opencv/opencv/issues/22388,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,22356,https://github.com/opencv/opencv/issues/22356,Incorrect Output,Data / Representation Issue,Shape / Layout,Modify Computation,Correcting Formula,W3
+opencv/opencv,22355,https://github.com/opencv/opencv/issues/22355,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22315,https://github.com/opencv/opencv/issues/22315,Incorrect Output,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,22312,https://github.com/opencv/opencv/issues/22312,Build Failure,Logic Error,State/Mode Error,Modify Configuration,Modify Configuration,S
+opencv/opencv,22302,https://github.com/opencv/opencv/issues/22302,Test Failure,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,S
+opencv/opencv,22291,https://github.com/opencv/opencv/issues/22291,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,S
+opencv/opencv,22284,https://github.com/opencv/opencv/issues/22284,Crash,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W1
+opencv/opencv,22272,https://github.com/opencv/opencv/issues/22272,Build Failure,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,22221,https://github.com/opencv/opencv/issues/22221,Crash,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,22214,https://github.com/opencv/opencv/issues/22214,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Add/Modify Assignment Expression,W1
+opencv/opencv,22209,https://github.com/opencv/opencv/issues/22209,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Invocation,Replace API,W3
+opencv/opencv,22206,https://github.com/opencv/opencv/issues/22206,Build Failure,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Binding Method Name Collision,S
+opencv/opencv,22205,https://github.com/opencv/opencv/issues/22205,Incorrect Output,Logic Error,State/Mode Error,Resource / State Management,Optimize Lifecycle Management,W3
+opencv/opencv,22204,https://github.com/opencv/opencv/issues/22204,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,22195,https://github.com/opencv/opencv/issues/22195,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22133,https://github.com/opencv/opencv/issues/22133,Incorrect Output,Numerical Issue,Numerical Issue,Modify Invocation,Modify Parameter,W3
+opencv/opencv,22126,https://github.com/opencv/opencv/issues/22126,Crash,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,22101,https://github.com/opencv/opencv/issues/22101,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,22096,https://github.com/opencv/opencv/issues/22096,Crash,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22088,https://github.com/opencv/opencv/issues/22088,Incorrect Output,Logic Error,Spatial/Geo Error,Modify Computation,Correcting Formula,W1
+opencv/opencv,22029,https://github.com/opencv/opencv/issues/22029,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,22012,https://github.com/opencv/opencv/issues/22012,Incorrect Output,Logic Error,Spatial/Geo Error,Modify Computation,Correcting Formula,W3
+opencv/opencv,21967,https://github.com/opencv/opencv/issues/21967,Crash,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,21947,https://github.com/opencv/opencv/issues/21947,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,21929,https://github.com/opencv/opencv/issues/21929,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,21899,https://github.com/opencv/opencv/issues/21899,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,21894,https://github.com/opencv/opencv/issues/21894,Crash,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,21891,https://github.com/opencv/opencv/issues/21891,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,21857,https://github.com/opencv/opencv/issues/21857,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,21853,https://github.com/opencv/opencv/issues/21853,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,21852,https://github.com/opencv/opencv/issues/21852,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,21851,https://github.com/opencv/opencv/issues/21851,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,21804,https://github.com/opencv/opencv/issues/21804,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,21783,https://github.com/opencv/opencv/issues/21783,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Correcting Formula,W3
+opencv/opencv,21732,https://github.com/opencv/opencv/issues/21732,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,21697,https://github.com/opencv/opencv/issues/21697,Crash,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,21696,https://github.com/opencv/opencv/issues/21696,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W1
+opencv/opencv,21659,https://github.com/opencv/opencv/issues/21659,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,21642,https://github.com/opencv/opencv/issues/21642,Interface Mismatch,Interface / Declaration Mismatch,Binding / Signature Mismatch,Modify Invocation,Modify Parameter,W3
+opencv/opencv,21637,https://github.com/opencv/opencv/issues/21637,Incorrect Output,Logic Error,State/Mode Error,Modify Computation,Add/Modify Assignment Expression,W2
+opencv/opencv,21634,https://github.com/opencv/opencv/issues/21634,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,21604,https://github.com/opencv/opencv/issues/21604,Build Failure,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+opencv/opencv,21597,https://github.com/opencv/opencv/issues/21597,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,21595,https://github.com/opencv/opencv/issues/21595,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,21584,https://github.com/opencv/opencv/issues/21584,Test Failure,Numerical Issue,Numerical Issue,Modify Configuration,Modify Configuration,W3
+opencv/opencv,21469,https://github.com/opencv/opencv/issues/21469,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,W3
+opencv/opencv,21465,https://github.com/opencv/opencv/issues/21465,Build Failure,Interface / Declaration Mismatch,API Contract Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,21459,https://github.com/opencv/opencv/issues/21459,Test Failure,Logic Error,State/Mode Error,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+opencv/opencv,21448,https://github.com/opencv/opencv/issues/21448,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+opencv/opencv,21401,https://github.com/opencv/opencv/issues/21401,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,21393,https://github.com/opencv/opencv/issues/21393,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,S
+opencv/opencv,21366,https://github.com/opencv/opencv/issues/21366,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,21346,https://github.com/opencv/opencv/issues/21346,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W4
+opencv/opencv,21299,https://github.com/opencv/opencv/issues/21299,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Import Missing Dependency,W4
+opencv/opencv,21290,https://github.com/opencv/opencv/issues/21290,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,21289,https://github.com/opencv/opencv/issues/21289,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,21287,https://github.com/opencv/opencv/issues/21287,Resource Issue,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+opencv/opencv,21255,https://github.com/opencv/opencv/issues/21255,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+opencv/opencv,21225,https://github.com/opencv/opencv/issues/21225,Build Failure,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,S
+opencv/opencv,21223,https://github.com/opencv/opencv/issues/21223,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,21220,https://github.com/opencv/opencv/issues/21220,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W4
+opencv/opencv,21198,https://github.com/opencv/opencv/issues/21198,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,21149,https://github.com/opencv/opencv/issues/21149,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+opencv/opencv,21118,https://github.com/opencv/opencv/issues/21118,Interface Mismatch,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,21109,https://github.com/opencv/opencv/issues/21109,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,21105,https://github.com/opencv/opencv/issues/21105,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,21098,https://github.com/opencv/opencv/issues/21098,Warning,Logic Error,State/Mode Error,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,21097,https://github.com/opencv/opencv/issues/21097,Test Failure,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,21076,https://github.com/opencv/opencv/issues/21076,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+opencv/opencv,21046,https://github.com/opencv/opencv/issues/21046,Resource Issue,Logic Error,State/Mode Error,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,21038,https://github.com/opencv/opencv/issues/21038,Crash,Logic Error,Pipeline Logic,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,21035,https://github.com/opencv/opencv/issues/21035,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+opencv/opencv,21029,https://github.com/opencv/opencv/issues/21029,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,21026,https://github.com/opencv/opencv/issues/21026,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,21021,https://github.com/opencv/opencv/issues/21021,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W1
+opencv/opencv,21006,https://github.com/opencv/opencv/issues/21006,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W1
+opencv/opencv,21004,https://github.com/opencv/opencv/issues/21004,Test Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,21002,https://github.com/opencv/opencv/issues/21002,Incorrect Output,Logic Error,State/Mode Error,Modify Computation,Add/Modify Assignment Expression,W4
+opencv/opencv,20968,https://github.com/opencv/opencv/issues/20968,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Computation,Correcting Formula,S
+opencv/opencv,20930,https://github.com/opencv/opencv/issues/20930,Interface Mismatch,Interface / Declaration Mismatch,Binding / Signature Mismatch,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,20913,https://github.com/opencv/opencv/issues/20913,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,20899,https://github.com/opencv/opencv/issues/20899,Incorrect Output,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,W1
+opencv/opencv,20896,https://github.com/opencv/opencv/issues/20896,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,20890,https://github.com/opencv/opencv/issues/20890,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+opencv/opencv,20888,https://github.com/opencv/opencv/issues/20888,Incorrect Output,Logic Error,Pipeline Logic,Modify Invocation,Replace API,W3
+opencv/opencv,20880,https://github.com/opencv/opencv/issues/20880,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,20873,https://github.com/opencv/opencv/issues/20873,Test Failure,Numerical Issue,Numerical Issue,Modify Configuration,Modify Configuration,W3
+opencv/opencv,20866,https://github.com/opencv/opencv/issues/20866,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,20865,https://github.com/opencv/opencv/issues/20865,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,20854,https://github.com/opencv/opencv/issues/20854,Incorrect Output,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+opencv/opencv,20852,https://github.com/opencv/opencv/issues/20852,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,20850,https://github.com/opencv/opencv/issues/20850,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,W4
+opencv/opencv,20824,https://github.com/opencv/opencv/issues/20824,Crash,Logic Error,Pipeline Logic,Modify Configuration,Modify Configuration,W4
+opencv/opencv,20822,https://github.com/opencv/opencv/issues/20822,Hang,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,20821,https://github.com/opencv/opencv/issues/20821,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,S
+opencv/opencv,20799,https://github.com/opencv/opencv/issues/20799,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,20792,https://github.com/opencv/opencv/issues/20792,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,20777,https://github.com/opencv/opencv/issues/20777,Test Failure,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+opencv/opencv,20751,https://github.com/opencv/opencv/issues/20751,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Add/Modify Assignment Expression,W3
+opencv/opencv,20717,https://github.com/opencv/opencv/issues/20717,Build Failure,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+opencv/opencv,20681,https://github.com/opencv/opencv/issues/20681,Crash,Interface / Declaration Mismatch,Binding / Signature Mismatch,Modify Invocation,Modify Parameter,W3
+opencv/opencv,20666,https://github.com/opencv/opencv/issues/20666,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+opencv/opencv,20659,https://github.com/opencv/opencv/issues/20659,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+opencv/opencv,20649,https://github.com/opencv/opencv/issues/20649,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+davisking/dlib,2902,https://github.com/davisking/dlib/issues/2902,Test Failure,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+davisking/dlib,2816,https://github.com/davisking/dlib/issues/2816,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+davisking/dlib,2807,https://github.com/davisking/dlib/issues/2807,Hang,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+davisking/dlib,2803,https://github.com/davisking/dlib/issues/2803,Warning,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Modify Configuration,S
+davisking/dlib,2801,https://github.com/davisking/dlib/issues/2801,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+davisking/dlib,2791,https://github.com/davisking/dlib/issues/2791,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+davisking/dlib,2772,https://github.com/davisking/dlib/issues/2772,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W1
+davisking/dlib,2753,https://github.com/davisking/dlib/issues/2753,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+davisking/dlib,2752,https://github.com/davisking/dlib/issues/2752,Build Failure,Interface / Declaration Mismatch,API Contract Mismatch,Platform / External Adaptation,Platform Migration,W1
+davisking/dlib,2749,https://github.com/davisking/dlib/issues/2749,Crash,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Update Dependencies,W3
+davisking/dlib,2506,https://github.com/davisking/dlib/issues/2506,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Platform / External Adaptation,Platform Migration,S
+libvips/libvips,4650,https://github.com/libvips/libvips/issues/4650,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W4
+libvips/libvips,4647,https://github.com/libvips/libvips/issues/4647,Crash,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+libvips/libvips,4638,https://github.com/libvips/libvips/issues/4638,Incorrect Output,Logic Error,Pipeline Logic,Modify Computation,Add/Modify Assignment Expression,W4
+libvips/libvips,4628,https://github.com/libvips/libvips/issues/4628,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W1
+libvips/libvips,4626,https://github.com/libvips/libvips/issues/4626,Incorrect Output,Logic Error,Pipeline Logic,Modify Computation,Add/Modify Assignment Expression,W1
+libvips/libvips,4609,https://github.com/libvips/libvips/issues/4609,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+libvips/libvips,4584,https://github.com/libvips/libvips/issues/4584,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W4
+libvips/libvips,4581,https://github.com/libvips/libvips/issues/4581,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W4
+libvips/libvips,4568,https://github.com/libvips/libvips/issues/4568,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W4
+libvips/libvips,4558,https://github.com/libvips/libvips/issues/4558,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Invocation,Modify Parameter,S
+libvips/libvips,4512,https://github.com/libvips/libvips/issues/4512,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W4
+libvips/libvips,4509,https://github.com/libvips/libvips/issues/4509,Incorrect Output,Logic Error,Pipeline Logic,Modify Computation,Correcting Formula,W4
+libvips/libvips,4496,https://github.com/libvips/libvips/issues/4496,Crash,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W1
+libvips/libvips,4494,https://github.com/libvips/libvips/issues/4494,Incorrect Output,Logic Error,Spatial/Geo Error,Modify Computation,Correcting Formula,W3
+libvips/libvips,4479,https://github.com/libvips/libvips/issues/4479,Incorrect Output,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W4
+libvips/libvips,4476,https://github.com/libvips/libvips/issues/4476,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+libvips/libvips,4475,https://github.com/libvips/libvips/issues/4475,Crash,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W1
+libvips/libvips,4437,https://github.com/libvips/libvips/issues/4437,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Correcting Formula,W1
+libvips/libvips,4400,https://github.com/libvips/libvips/issues/4400,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+libvips/libvips,4397,https://github.com/libvips/libvips/issues/4397,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W1
+libvips/libvips,4363,https://github.com/libvips/libvips/issues/4363,Warning,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+libvips/libvips,4360,https://github.com/libvips/libvips/issues/4360,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Data Representation,Convert Data Type,W2
+libvips/libvips,4352,https://github.com/libvips/libvips/issues/4352,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+libvips/libvips,4351,https://github.com/libvips/libvips/issues/4351,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,S
+libvips/libvips,4346,https://github.com/libvips/libvips/issues/4346,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Others,Others,W1
+libvips/libvips,4343,https://github.com/libvips/libvips/issues/4343,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W2
+libvips/libvips,4338,https://github.com/libvips/libvips/issues/4338,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W3
+libvips/libvips,4336,https://github.com/libvips/libvips/issues/4336,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Add/Modify Assignment Expression,W1
+libvips/libvips,4330,https://github.com/libvips/libvips/issues/4330,Build Failure,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+libvips/libvips,4327,https://github.com/libvips/libvips/issues/4327,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+libvips/libvips,4325,https://github.com/libvips/libvips/issues/4325,Incorrect Output,Logic Error,Pipeline Logic,Modify Computation,Add/Modify Assignment Expression,W4
+libvips/libvips,4321,https://github.com/libvips/libvips/issues/4321,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+libvips/libvips,4317,https://github.com/libvips/libvips/issues/4317,Crash,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+libvips/libvips,4316,https://github.com/libvips/libvips/issues/4316,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+libvips/libvips,4306,https://github.com/libvips/libvips/issues/4306,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+libvips/libvips,4305,https://github.com/libvips/libvips/issues/4305,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+libvips/libvips,4301,https://github.com/libvips/libvips/issues/4301,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W2
+libvips/libvips,4278,https://github.com/libvips/libvips/issues/4278,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+libvips/libvips,4277,https://github.com/libvips/libvips/issues/4277,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W4
+libvips/libvips,4276,https://github.com/libvips/libvips/issues/4276,Resource Issue,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,S
+libvips/libvips,4247,https://github.com/libvips/libvips/issues/4247,Incorrect Output,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,S
+libvips/libvips,4241,https://github.com/libvips/libvips/issues/4241,Test Failure,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+libvips/libvips,4239,https://github.com/libvips/libvips/issues/4239,Hang,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,W4
+libvips/libvips,4232,https://github.com/libvips/libvips/issues/4232,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+libvips/libvips,4206,https://github.com/libvips/libvips/issues/4206,Warning,Interface / Declaration Mismatch,API Contract Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+libvips/libvips,4205,https://github.com/libvips/libvips/issues/4205,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+libvips/libvips,4193,https://github.com/libvips/libvips/issues/4193,Interface Mismatch,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Invocation,Replace API,S
+libvips/libvips,4192,https://github.com/libvips/libvips/issues/4192,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W4
+libvips/libvips,4182,https://github.com/libvips/libvips/issues/4182,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,S
+libvips/libvips,4178,https://github.com/libvips/libvips/issues/4178,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W4
+libvips/libvips,4170,https://github.com/libvips/libvips/issues/4170,Resource Issue,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+libvips/libvips,4169,https://github.com/libvips/libvips/issues/4169,Incorrect Output,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Computation,Correcting Formula,W1
+libvips/libvips,4154,https://github.com/libvips/libvips/issues/4154,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+libvips/libvips,4143,https://github.com/libvips/libvips/issues/4143,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W1
+libvips/libvips,4132,https://github.com/libvips/libvips/issues/4132,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+libvips/libvips,4120,https://github.com/libvips/libvips/issues/4120,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,S
+libvips/libvips,4109,https://github.com/libvips/libvips/issues/4109,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W4
+libvips/libvips,4104,https://github.com/libvips/libvips/issues/4104,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+libvips/libvips,4101,https://github.com/libvips/libvips/issues/4101,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,W3
+libvips/libvips,4088,https://github.com/libvips/libvips/issues/4088,Build Failure,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,S
+libvips/libvips,4087,https://github.com/libvips/libvips/issues/4087,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W1
+libvips/libvips,4051,https://github.com/libvips/libvips/issues/4051,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W4
+libvips/libvips,4040,https://github.com/libvips/libvips/issues/4040,Incorrect Output,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W2
+libvips/libvips,4026,https://github.com/libvips/libvips/issues/4026,Interface Mismatch,Interface / Declaration Mismatch,Binding / Signature Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,W2
+libvips/libvips,4015,https://github.com/libvips/libvips/issues/4015,Crash,Data / Representation Issue,Data Type,Modify Invocation,Replace API,S
+libvips/libvips,4003,https://github.com/libvips/libvips/issues/4003,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Invocation,Replace API,S
+libvips/libvips,4001,https://github.com/libvips/libvips/issues/4001,Incorrect Output,Concurrency Issue,Concurrency Issue,Modify Configuration,Modify Configuration,S
+libvips/libvips,3984,https://github.com/libvips/libvips/issues/3984,Crash,Numerical Issue,Numerical Issue,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+libvips/libvips,3977,https://github.com/libvips/libvips/issues/3977,Crash,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+libvips/libvips,3975,https://github.com/libvips/libvips/issues/3975,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+libvips/libvips,3945,https://github.com/libvips/libvips/issues/3945,Incorrect Output,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Update Dependencies,W3
+libvips/libvips,3922,https://github.com/libvips/libvips/issues/3922,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Computation,Add/Modify Assignment Expression,W4
+libvips/libvips,3903,https://github.com/libvips/libvips/issues/3903,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W4
+libvips/libvips,3897,https://github.com/libvips/libvips/issues/3897,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+libvips/libvips,3885,https://github.com/libvips/libvips/issues/3885,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W4
+libvips/libvips,3880,https://github.com/libvips/libvips/issues/3880,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W4
+libvips/libvips,3879,https://github.com/libvips/libvips/issues/3879,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+libvips/libvips,3876,https://github.com/libvips/libvips/issues/3876,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+libvips/libvips,3874,https://github.com/libvips/libvips/issues/3874,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+libvips/libvips,3873,https://github.com/libvips/libvips/issues/3873,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W1
+libvips/libvips,3869,https://github.com/libvips/libvips/issues/3869,Resource Issue,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,S
+libvips/libvips,3865,https://github.com/libvips/libvips/issues/3865,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Configuration,Modify Configuration,W3
+libvips/libvips,3855,https://github.com/libvips/libvips/issues/3855,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+libvips/libvips,3849,https://github.com/libvips/libvips/issues/3849,Incorrect Output,Logic Error,Pipeline Logic,Modify Data Representation,Convert Data Type,W4
+libvips/libvips,3842,https://github.com/libvips/libvips/issues/3842,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+libvips/libvips,3835,https://github.com/libvips/libvips/issues/3835,Crash,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+libvips/libvips,3830,https://github.com/libvips/libvips/issues/3830,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+libvips/libvips,3816,https://github.com/libvips/libvips/issues/3816,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+libvips/libvips,3808,https://github.com/libvips/libvips/issues/3808,Incorrect Output,Logic Error,Pipeline Logic,Modify Computation,Add/Modify Assignment Expression,W4
+libvips/libvips,3807,https://github.com/libvips/libvips/issues/3807,Build Failure,Interface / Declaration Mismatch,API Contract Mismatch,Modify Invocation,Modify Parameter,W1
+libvips/libvips,3803,https://github.com/libvips/libvips/issues/3803,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+libvips/libvips,3786,https://github.com/libvips/libvips/issues/3786,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W1
+libvips/libvips,3784,https://github.com/libvips/libvips/issues/3784,Incorrect Output,Logic Error,Pipeline Logic,Modify Computation,Correcting Formula,W4
+libvips/libvips,3783,https://github.com/libvips/libvips/issues/3783,Warning,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,W3
+libvips/libvips,3782,https://github.com/libvips/libvips/issues/3782,Crash,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,W3
+libvips/libvips,3777,https://github.com/libvips/libvips/issues/3777,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+libvips/libvips,3775,https://github.com/libvips/libvips/issues/3775,Incorrect Output,Logic Error,Pipeline Logic,Modify Computation,Add/Modify Assignment Expression,W4
+libvips/libvips,3757,https://github.com/libvips/libvips/issues/3757,Interface Mismatch,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W4
+libvips/libvips,3749,https://github.com/libvips/libvips/issues/3749,Build Failure,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+libvips/libvips,3738,https://github.com/libvips/libvips/issues/3738,Crash,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Import Missing Dependency,W4
+libvips/libvips,3656,https://github.com/libvips/libvips/issues/3656,Interface Mismatch,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+libvips/libvips,3655,https://github.com/libvips/libvips/issues/3655,Crash,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+libvips/libvips,3642,https://github.com/libvips/libvips/issues/3642,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+libvips/libvips,3621,https://github.com/libvips/libvips/issues/3621,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+libvips/libvips,3619,https://github.com/libvips/libvips/issues/3619,Crash,Data / Representation Issue,Shape / Layout,Modify Data Representation,Convert Data Type,W1
+libvips/libvips,3614,https://github.com/libvips/libvips/issues/3614,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W1
+libvips/libvips,3600,https://github.com/libvips/libvips/issues/3600,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,S
+libvips/libvips,3590,https://github.com/libvips/libvips/issues/3590,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+libvips/libvips,3588,https://github.com/libvips/libvips/issues/3588,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W4
+libvips/libvips,3564,https://github.com/libvips/libvips/issues/3564,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+libvips/libvips,3562,https://github.com/libvips/libvips/issues/3562,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W2
+libvips/libvips,3556,https://github.com/libvips/libvips/issues/3556,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W1
+libvips/libvips,3552,https://github.com/libvips/libvips/issues/3552,Resource Issue,Concurrency Issue,Concurrency Issue,Resource / State Management,Concurrency Control / Synchronization Fix,W4
+libvips/libvips,3544,https://github.com/libvips/libvips/issues/3544,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,S
+libvips/libvips,3538,https://github.com/libvips/libvips/issues/3538,Resource Issue,Logic Error,Pipeline Logic,Resource / State Management,Optimize Lifecycle Management,S
+libvips/libvips,3509,https://github.com/libvips/libvips/issues/3509,Crash,Logic Error,Indexing/Boundary,Modify Computation,Correcting Formula,W4
+libvips/libvips,3482,https://github.com/libvips/libvips/issues/3482,Resource Issue,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W1
+libvips/libvips,3479,https://github.com/libvips/libvips/issues/3479,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W2
+libvips/libvips,3468,https://github.com/libvips/libvips/issues/3468,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W4
+libvips/libvips,3463,https://github.com/libvips/libvips/issues/3463,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+libvips/libvips,3461,https://github.com/libvips/libvips/issues/3461,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+libvips/libvips,3453,https://github.com/libvips/libvips/issues/3453,Incorrect Output,Logic Error,Pipeline Logic,Modify Computation,Correcting Formula,W4
+libvips/libvips,3446,https://github.com/libvips/libvips/issues/3446,Test Failure,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+libvips/libvips,3439,https://github.com/libvips/libvips/issues/3439,Incorrect Output,Logic Error,Indexing/Boundary,Modify Computation,Correcting Formula,W1
+libvips/libvips,3438,https://github.com/libvips/libvips/issues/3438,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+libvips/libvips,3429,https://github.com/libvips/libvips/issues/3429,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+libvips/libvips,3411,https://github.com/libvips/libvips/issues/3411,Crash,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W4
+libvips/libvips,3405,https://github.com/libvips/libvips/issues/3405,Incorrect Output,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Control Flow,Add relevant functions/methods,W1
+libvips/libvips,3403,https://github.com/libvips/libvips/issues/3403,Incorrect Output,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+libvips/libvips,3397,https://github.com/libvips/libvips/issues/3397,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W1
+libvips/libvips,3380,https://github.com/libvips/libvips/issues/3380,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add relevant functions/methods,W1
+libvips/libvips,3378,https://github.com/libvips/libvips/issues/3378,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+libvips/libvips,3337,https://github.com/libvips/libvips/issues/3337,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+libvips/libvips,3336,https://github.com/libvips/libvips/issues/3336,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+libvips/libvips,3335,https://github.com/libvips/libvips/issues/3335,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+libvips/libvips,3323,https://github.com/libvips/libvips/issues/3323,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W4
+libvips/libvips,3276,https://github.com/libvips/libvips/issues/3276,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+libvips/libvips,3275,https://github.com/libvips/libvips/issues/3275,Incorrect Output,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+libvips/libvips,3274,https://github.com/libvips/libvips/issues/3274,Warning,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W1
+libvips/libvips,3273,https://github.com/libvips/libvips/issues/3273,Incorrect Output,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+libvips/libvips,3265,https://github.com/libvips/libvips/issues/3265,Incorrect Output,Data / Representation Issue,Shape / Layout,Modify Computation,Correcting Formula,W4
+libvips/libvips,3255,https://github.com/libvips/libvips/issues/3255,Docs Issue,Logic Error,Pipeline Logic,Modify Configuration,Modify Configuration,S
+libvips/libvips,3254,https://github.com/libvips/libvips/issues/3254,Interface Mismatch,Interface / Declaration Mismatch,API Contract Mismatch,Modify Control Flow,Add relevant functions/methods,S
+libvips/libvips,3250,https://github.com/libvips/libvips/issues/3250,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+scikit-image/scikit-image,7890,https://github.com/scikit-image/scikit-image/issues/7890,Crash,Logic Error,Algorithm Mismatch,Modify Invocation,Replace API,S
+scikit-image/scikit-image,7880,https://github.com/scikit-image/scikit-image/issues/7880,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Structural / Maintenance Fix,Code/Documentation Structure Fix,W4
+scikit-image/scikit-image,7825,https://github.com/scikit-image/scikit-image/issues/7825,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+scikit-image/scikit-image,7822,https://github.com/scikit-image/scikit-image/issues/7822,Resource Issue,Logic Error,Algorithm Mismatch,Modify Computation,Add/Modify Assignment Expression,W3
+scikit-image/scikit-image,7818,https://github.com/scikit-image/scikit-image/issues/7818,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+scikit-image/scikit-image,7685,https://github.com/scikit-image/scikit-image/issues/7685,Test Failure,Data / Representation Issue,Shape / Layout,Modify Data Representation,Data Reshape,W3
+scikit-image/scikit-image,7653,https://github.com/scikit-image/scikit-image/issues/7653,Test Failure,Numerical Issue,Numerical Issue,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+scikit-image/scikit-image,7640,https://github.com/scikit-image/scikit-image/issues/7640,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+scikit-image/scikit-image,7636,https://github.com/scikit-image/scikit-image/issues/7636,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Modify Invocation,Replace API,W4
+scikit-image/scikit-image,7629,https://github.com/scikit-image/scikit-image/issues/7629,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+scikit-image/scikit-image,7621,https://github.com/scikit-image/scikit-image/issues/7621,Crash,Logic Error,Pipeline Logic,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+scikit-image/scikit-image,7597,https://github.com/scikit-image/scikit-image/issues/7597,Warning,Numerical Issue,Numerical Issue,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+scikit-image/scikit-image,7596,https://github.com/scikit-image/scikit-image/issues/7596,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Invocation,Replace API,S
+scikit-image/scikit-image,7585,https://github.com/scikit-image/scikit-image/issues/7585,Test Failure,Logic Error,Indexing/Boundary,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+scikit-image/scikit-image,7564,https://github.com/scikit-image/scikit-image/issues/7564,Docs Issue,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+scikit-image/scikit-image,7539,https://github.com/scikit-image/scikit-image/issues/7539,Interface Mismatch,Interface / Declaration Mismatch,API Contract Mismatch,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+scikit-image/scikit-image,7530,https://github.com/scikit-image/scikit-image/issues/7530,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+scikit-image/scikit-image,7504,https://github.com/scikit-image/scikit-image/issues/7504,Incorrect Output,Logic Error,State/Mode Error,Structural / Maintenance Fix,Code/Documentation Structure Fix,W4
+scikit-image/scikit-image,7499,https://github.com/scikit-image/scikit-image/issues/7499,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Add/Modify Assignment Expression,W2
+scikit-image/scikit-image,7478,https://github.com/scikit-image/scikit-image/issues/7478,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Structural / Maintenance Fix,Invalid Specifier Cleanup,S
+scikit-image/scikit-image,7474,https://github.com/scikit-image/scikit-image/issues/7474,Crash,Logic Error,Algorithm Mismatch,Resource / State Management,Optimize Lifecycle Management,W3
+scikit-image/scikit-image,7472,https://github.com/scikit-image/scikit-image/issues/7472,Crash,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+scikit-image/scikit-image,7467,https://github.com/scikit-image/scikit-image/issues/7467,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+scikit-image/scikit-image,7460,https://github.com/scikit-image/scikit-image/issues/7460,Incorrect Output,Logic Error,Pipeline Logic,Modify Configuration,Modify Configuration,S
+scikit-image/scikit-image,7445,https://github.com/scikit-image/scikit-image/issues/7445,Interface Mismatch,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Invocation,Replace API,S
+scikit-image/scikit-image,7443,https://github.com/scikit-image/scikit-image/issues/7443,Build Failure,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,S
+scikit-image/scikit-image,7413,https://github.com/scikit-image/scikit-image/issues/7413,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+scikit-image/scikit-image,7403,https://github.com/scikit-image/scikit-image/issues/7403,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+scikit-image/scikit-image,7398,https://github.com/scikit-image/scikit-image/issues/7398,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,S
+scikit-image/scikit-image,7385,https://github.com/scikit-image/scikit-image/issues/7385,Interface Mismatch,Data / Representation Issue,Data Type,Modify Control Flow,Add/Remove/Modify Conditional Expression,W2
+scikit-image/scikit-image,7383,https://github.com/scikit-image/scikit-image/issues/7383,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+scikit-image/scikit-image,7351,https://github.com/scikit-image/scikit-image/issues/7351,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+scikit-image/scikit-image,7337,https://github.com/scikit-image/scikit-image/issues/7337,Incorrect Output,Numerical Issue,Numerical Issue,Modify Computation,Correcting Formula,W3
+scikit-image/scikit-image,7332,https://github.com/scikit-image/scikit-image/issues/7332,Incorrect Output,Logic Error,State/Mode Error,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+scikit-image/scikit-image,7317,https://github.com/scikit-image/scikit-image/issues/7317,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+scikit-image/scikit-image,7312,https://github.com/scikit-image/scikit-image/issues/7312,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,W3
+scikit-image/scikit-image,7308,https://github.com/scikit-image/scikit-image/issues/7308,Incorrect Output,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W3
+scikit-image/scikit-image,7291,https://github.com/scikit-image/scikit-image/issues/7291,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+scikit-image/scikit-image,7257,https://github.com/scikit-image/scikit-image/issues/7257,Warning,Logic Error,Algorithm Mismatch,Modify Control Flow,Add/Remove/Modify Conditional Expression,S
+scikit-image/scikit-image,7246,https://github.com/scikit-image/scikit-image/issues/7246,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+scikit-image/scikit-image,7233,https://github.com/scikit-image/scikit-image/issues/7233,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+scikit-image/scikit-image,7224,https://github.com/scikit-image/scikit-image/issues/7224,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Platform / External Adaptation,Update URL,S
+scikit-image/scikit-image,7222,https://github.com/scikit-image/scikit-image/issues/7222,Interface Mismatch,Data / Representation Issue,Shape / Layout,Modify Computation,Correcting Formula,W3
+scikit-image/scikit-image,7221,https://github.com/scikit-image/scikit-image/issues/7221,Interface Mismatch,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+scikit-image/scikit-image,7212,https://github.com/scikit-image/scikit-image/issues/7212,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+scikit-image/scikit-image,7146,https://github.com/scikit-image/scikit-image/issues/7146,Warning,Numerical Issue,Numerical Issue,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+scikit-image/scikit-image,7144,https://github.com/scikit-image/scikit-image/issues/7144,Interface Mismatch,Parameter Handling,Incorrect Handling of Parameters,Modify Invocation,Modify Parameter,W3
+scikit-image/scikit-image,7129,https://github.com/scikit-image/scikit-image/issues/7129,Interface Mismatch,Data / Representation Issue,Data Type,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+scikit-image/scikit-image,7117,https://github.com/scikit-image/scikit-image/issues/7117,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+scikit-image/scikit-image,7091,https://github.com/scikit-image/scikit-image/issues/7091,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+scikit-image/scikit-image,7090,https://github.com/scikit-image/scikit-image/issues/7090,Incorrect Output,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+scikit-image/scikit-image,7089,https://github.com/scikit-image/scikit-image/issues/7089,Crash,Logic Error,Pipeline Logic,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+scikit-image/scikit-image,7083,https://github.com/scikit-image/scikit-image/issues/7083,Interface Mismatch,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+scikit-image/scikit-image,7079,https://github.com/scikit-image/scikit-image/issues/7079,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+scikit-image/scikit-image,7068,https://github.com/scikit-image/scikit-image/issues/7068,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Platform / External Adaptation,Update URL,S
+scikit-image/scikit-image,7067,https://github.com/scikit-image/scikit-image/issues/7067,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Computation,Correcting Formula,W3
+scikit-image/scikit-image,7062,https://github.com/scikit-image/scikit-image/issues/7062,Build Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+scikit-image/scikit-image,7051,https://github.com/scikit-image/scikit-image/issues/7051,Test Failure,Numerical Issue,Numerical Issue,Modify Configuration,Update Dependencies,W3
+scikit-image/scikit-image,7042,https://github.com/scikit-image/scikit-image/issues/7042,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
+scikit-image/scikit-image,7038,https://github.com/scikit-image/scikit-image/issues/7038,Interface Mismatch,Interface / Declaration Mismatch,Missing Declaration,Modify Control Flow,Add relevant functions/methods,W3
+scikit-image/scikit-image,7033,https://github.com/scikit-image/scikit-image/issues/7033,Test Failure,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+scikit-image/scikit-image,7000,https://github.com/scikit-image/scikit-image/issues/7000,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W1
+scikit-image/scikit-image,6993,https://github.com/scikit-image/scikit-image/issues/6993,Test Failure,Interface / Declaration Mismatch,Missing Declaration,Modify Configuration,Modify Configuration,W1
+scikit-image/scikit-image,6955,https://github.com/scikit-image/scikit-image/issues/6955,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Modify Configuration,S
+scikit-image/scikit-image,6951,https://github.com/scikit-image/scikit-image/issues/6951,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Platform / External Adaptation,Update URL,S
+scikit-image/scikit-image,6939,https://github.com/scikit-image/scikit-image/issues/6939,Warning,Lifecycle / State Management,Incorrect Lifecycle Management,Resource / State Management,Optimize Lifecycle Management,W1
+scikit-image/scikit-image,6919,https://github.com/scikit-image/scikit-image/issues/6919,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+scikit-image/scikit-image,6908,https://github.com/scikit-image/scikit-image/issues/6908,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,S
+scikit-image/scikit-image,7849,https://github.com/scikit-image/scikit-image/issues/7849,Test Failure,Logic Error,Algorithm Mismatch,Modify Invocation,Modify Parameter,W3
+scikit-image/scikit-image,7805,https://github.com/scikit-image/scikit-image/issues/7805,Build Failure,Logic Error,Pipeline Logic,Modify Configuration,Modify Configuration,S
+scikit-image/scikit-image,7784,https://github.com/scikit-image/scikit-image/issues/7784,Test Failure,Logic Error,State/Mode Error,Modify Invocation,Modify Parameter,S
+scikit-image/scikit-image,7661,https://github.com/scikit-image/scikit-image/issues/7661,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Add/Modify Assignment Expression,W3
+scikit-image/scikit-image,7639,https://github.com/scikit-image/scikit-image/issues/7639,Build Failure,Interface / Declaration Mismatch,Missing Declaration,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+scikit-image/scikit-image,7635,https://github.com/scikit-image/scikit-image/issues/7635,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W3
+scikit-image/scikit-image,7554,https://github.com/scikit-image/scikit-image/issues/7554,Test Failure,Parameter Handling,Incorrect Handling of Parameters,Modify Configuration,Modify Configuration,S
+scikit-image/scikit-image,7491,https://github.com/scikit-image/scikit-image/issues/7491,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W3
+scikit-image/scikit-image,7485,https://github.com/scikit-image/scikit-image/issues/7485,Build Failure,Documentation / Annotation Issue,Documentation Issue,Modify Configuration,Modify Configuration,S
+scikit-image/scikit-image,7450,https://github.com/scikit-image/scikit-image/issues/7450,Test Failure,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+scikit-image/scikit-image,7428,https://github.com/scikit-image/scikit-image/issues/7428,Incorrect Output,Logic Error,Algorithm Mismatch,Modify Computation,Correcting Formula,W3
+scikit-image/scikit-image,7380,https://github.com/scikit-image/scikit-image/issues/7380,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+scikit-image/scikit-image,7339,https://github.com/scikit-image/scikit-image/issues/7339,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W1
+scikit-image/scikit-image,7301,https://github.com/scikit-image/scikit-image/issues/7301,Crash,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W3
+scikit-image/scikit-image,7247,https://github.com/scikit-image/scikit-image/issues/7247,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+scikit-image/scikit-image,7207,https://github.com/scikit-image/scikit-image/issues/7207,Test Failure,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Configuration,Update Dependencies,W1
+scikit-image/scikit-image,7158,https://github.com/scikit-image/scikit-image/issues/7158,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+scikit-image/scikit-image,7105,https://github.com/scikit-image/scikit-image/issues/7105,Crash,Data / Representation Issue,Data Type,Modify Data Representation,Convert Data Type,W2
+scikit-image/scikit-image,7048,https://github.com/scikit-image/scikit-image/issues/7048,Build Failure,Environment / Dependency Incompatibility,Platform Incompatibility,Modify Configuration,Modify Configuration,S
+scikit-image/scikit-image,7012,https://github.com/scikit-image/scikit-image/issues/7012,Build Failure,Logic Error,Pipeline Logic,Modify Configuration,Modify Configuration,S
+scikit-image/scikit-image,6920,https://github.com/scikit-image/scikit-image/issues/6920,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+scikit-image/scikit-image,7650,https://github.com/scikit-image/scikit-image/issues/7650,Warning,Documentation / Annotation Issue,Typing / Annotation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+scikit-image/scikit-image,7543,https://github.com/scikit-image/scikit-image/issues/7543,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Modify Invocation,Modify Parameter,S
+scikit-image/scikit-image,7542,https://github.com/scikit-image/scikit-image/issues/7542,Test Failure,Parameter Handling,Incorrect Handling of Parameters,Modify Configuration,Modify Configuration,S
+scikit-image/scikit-image,7458,https://github.com/scikit-image/scikit-image/issues/7458,Resource Issue,Logic Error,Algorithm Mismatch,Structural / Maintenance Fix,Code/Documentation Structure Fix,W3
+scikit-image/scikit-image,7457,https://github.com/scikit-image/scikit-image/issues/7457,Incorrect Output,Logic Error,State/Mode Error,Modify Computation,Add/Modify Assignment Expression,W3
+scikit-image/scikit-image,7361,https://github.com/scikit-image/scikit-image/issues/7361,Warning,Environment / Dependency Incompatibility,Dependency Incompatibility,Modify Control Flow,Add/Remove/Modify Conditional Expression,W4
+scikit-image/scikit-image,7075,https://github.com/scikit-image/scikit-image/issues/7075,Docs Issue,Documentation / Annotation Issue,Documentation Issue,Structural / Maintenance Fix,Code/Documentation Structure Fix,S
+scikit-image/scikit-image,7064,https://github.com/scikit-image/scikit-image/issues/7064,Incorrect Output,Parameter Handling,Incorrect Handling of Parameters,Modify Control Flow,Add/Remove/Modify Conditional Expression,W3
